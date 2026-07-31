@@ -57,16 +57,7 @@ entity/name/
 
 ## License
 
-This project is licensed under the `Educational Use License` (see `LICENSE`).
-
-Allowed:
-- Study and learn from the code.
-- Modify and use locally for personal, non-commercial purposes.
-
-Not allowed without prior written permission:
-- Selling this game or derivative works.
-- Publishing or redistributing this game or derivative works.
-- Any commercial use.
+This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## ❤️ Support project ❤️
 
