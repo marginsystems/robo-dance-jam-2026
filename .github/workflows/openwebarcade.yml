@@ -16,9 +16,7 @@ jobs:
           java-version: "21"
       - name: Download Defold bob.jar
         run: |
-          TAG=$(curl -fsSL https://api.github.com/repos/defold/defold/releases/latest | jq -r .tag_name)
-          echo "Using Defold $TAG"
-          curl -fsSL "https://github.com/defold/defold/releases/download/${TAG}/bob.jar" -o /tmp/bob.jar
+          curl -fsSL "https://github.com/defold/defold/releases/download/1.14.1/bob.jar" -o /tmp/bob.jar
       - name: Build HTML5 bundle
         run: |
           java -jar /tmp/bob.jar --platform=wasm-web --architectures=wasm-web --archive --variant=release --bundle-output=dist resolve distclean build bundle
