@@ -1,4 +1,4 @@
-font: "/assets/fonts/troika.otf"
+font: "/assets/fonts/Fredoka-Bold.ttf"
 material: "/materials/gui_world/gui_world_font_df.material"
 size: 40
 outline_alpha: 1.0
