@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "21"
+          java-version: "25"
       - name: Download Defold bob.jar
         run: |
           curl -fsSL "https://github.com/defold/defold/releases/download/1.14.1/bob.jar" -o /tmp/bob.jar
